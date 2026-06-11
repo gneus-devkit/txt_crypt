@@ -1,7 +1,7 @@
 import encryption
 import tkinter as tk
 from tkinter import filedialog
-import time
+import time 
  
 def open_file_explorer():
     root = tk.Tk()
@@ -93,6 +93,5 @@ def start():
         time.sleep(3)
         start()
             
-
 if __name__ == '__main__':
     start() 

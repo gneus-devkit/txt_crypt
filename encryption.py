@@ -1,5 +1,5 @@
 import string
-
+ 
 def _shift_translate(text, chars, shift, reverse=False):
     """Translate text by shifting the characters in `chars` circularly."""
     shifted = chars[shift:] + chars[:shift]

@@ -2,7 +2,7 @@ import encryption
 import tkinter as tk
 from tkinter import filedialog
 import time
-
+ 
 def open_file_explorer():
     root = tk.Tk()
     root.withdraw()

@@ -1,4 +1,4 @@
-import string
+import string 
  
 def _shift_translate(text, chars, shift, reverse=False):
     """Translate text by shifting the characters in `chars` circularly."""
@@ -116,7 +116,5 @@ if __name__ == "__main__":
     print("Encrypted:\n", encrypted)
     decrypted = decrypt_7(encrypted)
     print("\nDecrypted:\n", decrypted)
-
-
-    
+   
 # txt_crypt
